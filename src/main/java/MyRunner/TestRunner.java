@@ -51,7 +51,7 @@ public final class TestRunner extends AbstractTestNGCucumberTests {
 
         String gridURL = "https://" + username + ":" + accesskey + "@hub.lambdatest.com/wd/hub";
 
-        System.out.println("Connecting to: " + gridURL);
+        System.out.println("Connecting to: hub.lambdatest.com");
         System.out.println("Capabilities: " + capabilities);
 
         RemoteWebDriver driver = new RemoteWebDriver(new URL(gridURL), capabilities);
